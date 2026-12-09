@@ -1,0 +1,21 @@
+# Python / Caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.ipynb_checkpoints/
+
+# Large downloaded datasets & pretrained base checkpoints (reproducible via scripts)
+datasets/
+*.zip
+yolo11n.pt
+yolov8n.pt
+yolov8s.pt
+yolo11s.pt
+mobile_sam.pt
+sam_b.pt
+runs/
+
+# OS
+Thumbs.db
+.DS_Store

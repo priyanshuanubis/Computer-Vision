@@ -1,0 +1,152 @@
+{
+  "total_images": 1000,
+  "train_images": 800,
+  "val_images": 200,
+  "total_boxes": 14863,
+  "train_boxes": 11902,
+  "val_boxes": 2961,
+  "unlabeled_images": 0,
+  "median_width": 2048,
+  "median_height": 1360,
+  "min_width": 1152,
+  "max_width": 2048,
+  "mean_luminance": 129.83,
+  "low_light_images_pct": 0.2,
+  "overexposed_images_pct": 0.2,
+  "overall_small_boxes_pct_at_640": 38.79,
+  "ultra_tiny_lt_10x10_at_640": 1677,
+  "duplicates_and_leakage": {
+    "exact_md5_duplicates": 0,
+    "cross_split_dhash_le_4": 1,
+    "cross_split_examples": [
+      {
+        "val_file": "source-9e10b0409f922546c35b276eb5a5756e.jpg",
+        "train_file": "source-efc23273c04e007083114c0f217335f0.jpg",
+        "hamming": 4
+      }
+    ],
+    "within_val_dhash_le_4": 0
+  },
+  "class_summary": {
+    "helmet": {
+      "class_id": 0,
+      "train_count": 1282,
+      "val_count": 294,
+      "total": 1576,
+      "small_pct_at_640": 49.2,
+      "medium_pct_at_640": 42.3,
+      "large_pct_at_640": 8.5,
+      "median_equiv_side_px_640": 33.4
+    },
+    "gloves": {
+      "class_id": 1,
+      "train_count": 1548,
+      "val_count": 381,
+      "total": 1929,
+      "small_pct_at_640": 35.2,
+      "medium_pct_at_640": 63.7,
+      "large_pct_at_640": 1.1,
+      "median_equiv_side_px_640": 40.2
+    },
+    "vest": {
+      "class_id": 2,
+      "train_count": 1476,
+      "val_count": 340,
+      "total": 1816,
+      "small_pct_at_640": 34.6,
+      "medium_pct_at_640": 23.2,
+      "large_pct_at_640": 42.1,
+      "median_equiv_side_px_640": 58.3
+    },
+    "boots": {
+      "class_id": 3,
+      "train_count": 2003,
+      "val_count": 481,
+      "total": 2484,
+      "small_pct_at_640": 44.0,
+      "medium_pct_at_640": 53.2,
+      "large_pct_at_640": 2.9,
+      "median_equiv_side_px_640": 41.1
+    },
+    "goggles": {
+      "class_id": 4,
+      "train_count": 612,
+      "val_count": 139,
+      "total": 751,
+      "small_pct_at_640": 17.7,
+      "medium_pct_at_640": 81.5,
+      "large_pct_at_640": 0.8,
+      "median_equiv_side_px_640": 42.1
+    },
+    "Person": {
+      "class_id": 5,
+      "train_count": 1962,
+      "val_count": 481,
+      "total": 2443,
+      "small_pct_at_640": 21.9,
+      "medium_pct_at_640": 25.7,
+      "large_pct_at_640": 52.4,
+      "median_equiv_side_px_640": 108.6
+    },
+    "no_helmet": {
+      "class_id": 6,
+      "train_count": 634,
+      "val_count": 179,
+      "total": 813,
+      "small_pct_at_640": 60.9,
+      "medium_pct_at_640": 29.4,
+      "large_pct_at_640": 9.7,
+      "median_equiv_side_px_640": 16.7
+    },
+    "no_goggle": {
+      "class_id": 7,
+      "train_count": 265,
+      "val_count": 82,
+      "total": 347,
+      "small_pct_at_640": 95.7,
+      "medium_pct_at_640": 4.0,
+      "large_pct_at_640": 0.3,
+      "median_equiv_side_px_640": 16.8
+    },
+    "no_gloves": {
+      "class_id": 8,
+      "train_count": 839,
+      "val_count": 203,
+      "total": 1042,
+      "small_pct_at_640": 60.3,
+      "medium_pct_at_640": 38.9,
+      "large_pct_at_640": 0.9,
+      "median_equiv_side_px_640": 24.4
+    },
+    "no_boots": {
+      "class_id": 9,
+      "train_count": 569,
+      "val_count": 178,
+      "total": 747,
+      "small_pct_at_640": 34.1,
+      "medium_pct_at_640": 63.6,
+      "large_pct_at_640": 2.3,
+      "median_equiv_side_px_640": 44.3
+    },
+    "forklift": {
+      "class_id": 10,
+      "train_count": 275,
+      "val_count": 73,
+      "total": 348,
+      "small_pct_at_640": 2.6,
+      "medium_pct_at_640": 16.4,
+      "large_pct_at_640": 81.0,
+      "median_equiv_side_px_640": 366.9
+    },
+    "no_vest": {
+      "class_id": 11,
+      "train_count": 437,
+      "val_count": 130,
+      "total": 567,
+      "small_pct_at_640": 35.8,
+      "medium_pct_at_640": 13.8,
+      "large_pct_at_640": 50.4,
+      "median_equiv_side_px_640": 101.2
+    }
+  }
+}
